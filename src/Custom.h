@@ -417,7 +417,7 @@ static const char DATA_ESPEASY_DEFAULT_MIN_CSS[] PROGMEM = {
 // #define FEATURE_SERVO  1   // Uncomment and set to 0 to explicitly disable SERVO support
 
 
-// #define USES_P001   // Switch
+#define USES_P001   // Switch
 #define USES_P002   // ADC
 // #define USES_P003   // Pulse
 #define USES_P004   // 1-Wire Temperature (Dallas/Maxim DS18B20)
