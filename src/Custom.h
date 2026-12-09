@@ -419,7 +419,7 @@ static const char DATA_ESPEASY_DEFAULT_MIN_CSS[] PROGMEM = {
 
 #define USES_P001   // Switch
 #define USES_P002   // ADC
-// #define USES_P003   // Pulse
+#define USES_P003   // Pulse
 #define USES_P004   // 1-Wire Temperature (Dallas/Maxim DS18B20)
 #define USES_P005   // DHT11/12/22 SONOFF2301/7021/MS01
 // #define USES_P006   // BMP085/180
